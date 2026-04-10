@@ -1,0 +1,549 @@
+body {
+    font-family: Poppins;
+    background-image: linear-gradient(to left, #F4ECE1, #FCFBF7);
+    margin-left: 70px;
+}
+
+
+  /* Header */
+
+.header {
+    margin: 60px 60px 60px 0px;
+    display: flex;
+        justify-content: space-between;
+}
+
+/* Header Icon */
+
+.header__icon {
+    width: 310px;
+    display: flex;
+        align-items: baseline;
+    /*Font*/
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 140%;
+}
+
+.header__icon img {
+    margin-right: 5px;
+}
+
+/* Header Navigation */
+
+.header__navigation {
+    display: flex;
+    align-items: center;
+    /*Font*/
+        font-size: 22px;
+}
+
+.header__navigation__pt {
+    padding-inline: 40px;
+    /*Font*/
+        color: black;
+        text-decoration: none;
+}
+
+.header__navigation__pt:hover {
+    /*Font*/
+        text-transform: uppercase;
+        color: #797979;
+}
+
+/* Header Search */
+
+.header__search {
+    padding: 5px;
+    padding-left: 35px;
+    display: flex;
+        align-items: center;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 1px 10px 20px -10px rgb(211, 210, 210);
+    border-radius: 100px;
+}
+
+.header__search a img {
+    margin: 10px 20px 10px 15px;
+}
+
+#header__searchInput {
+    border: none;
+    outline: none;
+    margin-left: 8px;
+    width: 160px;
+    height: 40px;
+    border-right: 1px solid rgb(211, 210, 210);
+    /*Font*/
+        font-size: 22px;
+}
+
+.header__search__notification {
+    width: 15px;
+    background-color: red;
+    box-shadow: 0px 0px 27px 0px rgb(223, 0, 0);
+    display: flex;
+        justify-content: center;
+    border-radius: 100%;
+    margin-left: -18px;
+    margin-top: -25px;
+    margin-right: 10px;
+    /*Font*/
+        color: white;
+        font-size: 10px;
+}
+
+/* Main */
+.main {
+    display: flex;
+        justify-content: space-between;
+}
+
+/* Main Info */
+
+.main__info {
+    display: flex;
+        flex-direction: column;
+}
+
+/* Main Info Name */
+
+.main__info__name {
+    display: flex;
+        flex-direction: row;
+        align-items: center;
+    height: 200px;
+    /*Font*/
+        font-weight: 700;
+}
+
+.main__info__name__title {
+    margin-right: 20px;
+    /*Font*/
+        font-size: 125px;
+        color: #FF7E00;
+        letter-spacing: -3.5%;
+}
+
+.main__info__name__span {
+    width: 221px;
+    /*Font*/
+        line-height: 95%;
+        font-size: 52px;
+        color: #2F2F2F;
+}
+
+/* Main Info Text */
+
+.main__info__text {
+    width: 568px;
+    /*Font*/
+        font-size: 22px;
+        color: #909090;
+        line-height: 139%;
+}
+
+/* Main Info Buttons */
+
+.main__info__buttons {
+    margin-top: 60px;
+    display: flex;
+        align-items: center;
+}
+
+/* Main Info Buttons Order */
+
+.button__order {
+    width: 188px;
+    height: 70px;
+    padding-inline: 20px;
+    margin-right: 25px;
+    background-color: #2F2F2F;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+    /*Font*/
+        color: white;
+        font-size: 20px;
+        line-height: 95%;
+        font-weight: 600;
+}
+
+.button__order:hover {
+    background-color: #e67e00;
+    transition: background-color 0.3s;
+}
+
+/* Main Info Buttons WatchVid */
+
+.button__WatchVid {
+    width: 57px;
+    height: 57px;
+    padding-inline: 20px;
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+}
+
+.button__WatchVid img {
+    width: 21px;
+}
+
+.button__WatchVid__text {
+    margin-left: 10px;
+    /*Font*/
+        font-size: 20px;
+        line-height: 95%;
+        font-weight: 600;
+        color: #2F2F2F;
+}
+
+.button__WatchVid:hover {
+    background-color: #e67e00;
+    transition: background-color 0.4s;
+}
+
+/* Main Info Rating */
+
+.main__info__rating {
+    display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+}
+
+.main__info__rating img {
+    margin-top: 110px;
+    margin-bottom: 10px;
+}
+
+.rating__text {
+    /*Font*/
+        font-weight: 600;
+        font-size: 18px;
+        color: #2F2F2F;
+        line-height: 140%;
+}
+
+.rating__text__reviews {
+    /*Font*/
+        font-weight: lighter;
+        color: #909090;
+}
+
+/* Main Picture */
+
+.main__img {
+    padding: 5px;
+}
+
+
+
+
+
+
+
+
+
+/* Брейкпоинт для планшетов (экраны шире 600px) */
+@media (max-width:1100px) {
+  body { 
+    margin-left: 10px;
+}
+
+  /* Header */
+
+.header {
+    margin: 60px 0px 60px 0px;
+        flex-direction: column;
+        position: relative;
+}
+
+/* Header Icon */
+
+.header__icon {
+    font-size: 50px;
+}
+
+.header__icon img {
+    width: 40px;
+}
+
+/* Header Navigation */
+
+.header__navigation {
+    margin-top: 20px;
+        flex-direction: column;
+    /*Font*/
+        font-size: 40px;
+        letter-spacing: 3px;
+}
+
+.header__navigation__pt {
+    margin-top: 16px;
+}
+
+/* Header Search */
+
+.header__search {
+    position: absolute;
+        right: 0px;
+}
+
+
+.header__search img {
+    width: 30px;
+}
+
+
+#header__searchInput {
+    width: 220px;
+    height: 60px;
+    /*Font*/
+        font-size: 30px;
+}
+
+/* Main */
+.main {
+    flex-direction: column;
+}
+
+/* Main Info */
+
+.main__info {
+    position: relative;
+}
+
+/* Main Info Name */
+
+.main__info__name__title {
+    /*Font*/
+        font-size: 180px;
+}
+
+.main__info__name__span {
+    /*Font*/
+        font-size: 75px;
+}
+
+/* Main Info Text */
+
+.main__info__text {
+    /*Font*/
+        font-size: 30px;
+}
+
+/* Main Info Buttons */
+
+.main__info__buttons {
+    margin-top: 0px;
+    position: absolute;
+        right: 0;
+        top: 390px;
+}
+
+/* Main Info Buttons Order */
+
+.button__order {
+    width: 250px;
+    height: 90px;
+    /*Font*/
+        font-size: 30px;
+}
+
+/* Main Info Buttons WatchVid */
+
+.button__WatchVid {
+    width: 90px;
+    height: 90px;
+}
+
+.button__WatchVid img {
+    width: 31px;
+    margin-left: 5px;
+}
+
+.button__WatchVid__text {
+    /*Font*/
+        font-size: 30px;
+}
+
+/* Main Info Rating */
+
+.main__info__rating img {
+    margin-top: 60px;
+    width: 240px;
+}
+
+.rating__text {
+    /*Font*/
+        font-size: 25px;
+}
+
+/* Main Picture */
+
+.main__img {
+    margin-top: 30px;
+    padding: 5px;
+}
+}
+/* Брейкпоинт для планшетов (экраны шире 00px) */
+
+
+
+
+
+
+
+
+
+
+
+
+/* Брейкпоинт для планшетов (экраны шире 1100px) */
+@media (max-width: 800px) {
+  body { 
+    margin: 5px;
+    margin-top: 20px;
+}
+  
+
+  /* Header */
+
+.header {
+    margin: 0px;
+    align-items: center;
+}
+
+/* Header Icon */
+
+.header__icon {
+    width: auto;
+        font-size: 32px;
+}
+
+.header__icon img {
+    width: 25px;
+}
+
+/* Header Navigation */
+
+.header__navigation {
+    margin-top: 0px;
+    margin-bottom: 15px;
+    border-top: solid 1px rgb(0, 0, 0);
+        font-size: 22px;
+}
+
+.header__navigation__pt:hover {
+    /*Font*/
+        text-transform: uppercase;
+        color: #797979;
+}
+
+/* Header Search */
+
+.header__search {
+    position: static;
+}
+
+#header__searchInput {
+    height: 40px;
+        font-size: 22px;
+}
+
+/* Main */
+.main {
+    align-items: center;
+}
+
+/* Main Info */
+
+/* Main Info Name */
+
+.main__info__name {
+    justify-content: center;
+}
+
+.main__info__name__title {
+    /*Font*/
+        font-size: 100px;
+}
+
+.main__info__name__span {
+    /*Font*/
+        font-size: 45px;
+}
+
+/* Main Info Text */
+
+.main__info__text {
+    width: auto;
+    /*Font*/
+        font-size: 13px;
+}
+
+/* Main Info Buttons */
+
+.main__info__buttons {
+    position: static;
+    margin-top: 60px;
+        justify-content: center;
+}
+
+/* Main Info Buttons Order */
+
+.button__order {
+    width: 188px;
+    height: 70px;
+    /*Font*/
+        font-size: 20px;
+}
+
+/* Main Info Buttons WatchVid */
+
+.button__WatchVid {
+    width: 57px;
+    height: 57px;
+}
+
+.button__WatchVid img {
+    width: 21px;
+    margin-left: 0px;
+}
+
+.button__WatchVid__text {
+    /*Font*/
+        font-size: 20px;
+}
+
+/* Main Info Rating */
+
+.main__info__rating {
+        align-content: center;
+        flex-wrap: wrap;
+}
+
+.rating__text {
+    /*Font*/
+        font-size: 18px;
+}
+
+/* Main Picture */
+
+.main__img {
+    width: 500px;
+}
+
+}
+/* Брейкпоинт для планшетов (экраны шире 1100px) */
+
+
+
+
+
+
+
+
+
+
